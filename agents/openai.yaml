@@ -1,0 +1,15 @@
+interface:
+  display_name: "Dead Code Cleaner"
+  short_description: "Detect and remove dead code via knowledge graph"
+  default_prompt: "Use $dead-code-cleaner to analyze the project, identify unused code through knowledge graph traversal, and safely remove dead code with verification at every stage."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "codebase-memory-mcp"
+      description: "Knowledge graph for codebase analysis and dead code detection"
+      transport: "stdio"
+      url: "codebase-memory-mcp"
+
+policy:
+  allow_implicit_invocation: true
